@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/img/advinn.jpg" width="200" alt="Adventurers Inn" style="border-radius: 50%;" />
+  <img src="/img/advinn.png" width="200" alt="Adventurers Inn" />
 
   # Adventurers Inn
 
